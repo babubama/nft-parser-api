@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nft-parser-api",
+  "main": "index.js",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "nft-parser-db",
+      "database_id": "eaf46257-9930-4976-b481-a6d76c6247e5"
+    }
+  ],
+  "vars": {
+    "MAX_PRICE_PAGES": "2"
+  }
+}
